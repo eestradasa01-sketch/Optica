@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Óptica Kristel</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header>
+    <h1>Óptica Kristel</h1>
+    <p>Innovación en cuidado visual</p>
+
+    <nav>
+      <ul class="menu">
+        <li><a href="citas.html">Citas</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="promociones.html">Promociones</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio">
+      <h2>Bienvenidos</h2>
+      <p>Tu salud visual es nuestra prioridad. Agenda tus citas, consulta productos y aprovecha promociones desde tu celular.</p>
+    </section>
+
+    <section id="citas">
+      <h2>Agenda tu cita</h2>
+      <p>Selecciona la fecha y hora que prefieras para tu atención personalizada.</p>
+      <button class="btn-cita">Agendar cita</button>
+    </section>
+
+    <section id="productos">
+      <h2>Nuestros productos</h2>
+      <p>Explora nuestra selección de monturas, lentes de contacto y accesorios de las mejores marcas.</p>
+    </section>
+
+    <section id="promociones">
+      <h2>Promociones</h2>
+      <p>Aprovecha descuentos exclusivos y beneficios especiales por agendar tu cita desde la app.</p>
+    </section>
+  </main>
+
+  <!-- Botón flotante -->
+  <button class="contacto-btn" id="toggleContacto">📞 Contacto</button>
+
+  <!-- Panel colapsable -->
+  <div class="contacto-panel" id="panelContacto">
+    <h3>📞 Contáctanos</h3>
+    <p><b>Teléfono:</b> 987 654 321</p>
+    <p><b>Correo:</b> contacto@optikristel.pe</p>
+    <p><b>Dirección:</b> Av. Grau 123, Piura</p>
+    <hr>
+    <h4>Envíanos un mensaje</h4>
+    <form>
+      <input type="text" placeholder="Tu nombre" required>
+      <input type="email" placeholder="Tu correo" required>
+      <textarea placeholder="Escribe tu mensaje..." rows="3"></textarea>
+      <button type="submit" class="enviar">Enviar</button>
+    </form>
+  </div>
+
+  <footer>
+    © 2025 Óptica Kristel - Innovación en cuidado visual
+  </footer>
+
+  <script>
+    const toggleBtn = document.getElementById("toggleContacto");
+    const panel = document.getElementById("panelContacto");
+    toggleBtn.addEventListener("click", () => {
+      panel.classList.toggle("active");
+    });
+  </script>
+
+</body>
+</html>

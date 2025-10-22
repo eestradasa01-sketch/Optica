@@ -1,0 +1,189 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fa;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ENCABEZADO Y MENÚ */
+header {
+  background: #0078d7;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+nav {
+  margin-top: 1rem;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding: 0;
+}
+
+.menu li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.menu li a:hover {
+  color: #cce5ff;
+}
+
+/* CONTENIDO PRINCIPAL */
+main {
+  flex: 1;
+  padding: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+h2 {
+  color: #0078d7;
+  margin-bottom: 1rem;
+}
+
+.btn-cita {
+  display: inline-block;
+  background: #0078d7;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.btn-cita:hover {
+  background: #005fa3;
+}
+
+/* CONTACTO COLLAPSABLE */
+.contacto-btn {
+  position: fixed;
+  right: 1rem;
+  bottom: 5rem;
+  background: #0078d7;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 0.7rem 1rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: background 0.3s;
+  z-index: 1000;
+}
+
+.contacto-btn:hover {
+  background: #005fa3;
+}
+
+.contacto-panel {
+  position: fixed;
+  right: 1rem;
+  bottom: 7rem;
+  width: 300px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  padding: 1.2rem;
+  display: none;
+  z-index: 999;
+}
+
+.contacto-panel.active {
+  display: block;
+}
+
+.contacto-panel h3 {
+  color: #0078d7;
+  margin-bottom: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.contacto-panel form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button.enviar {
+  background: #0078d7;
+  color: white;
+  border: none;
+  padding: 0.6rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button.enviar:hover {
+  background: #005fa3;
+}
+
+/* FOOTER FIJO */
+footer {
+  background: #0078d7;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+/* RESPONSIVIDAD */
+@media (max-width: 700px) {
+  .menu {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+  }
+
+  main {
+    padding: 1rem;
+  }
+
+  .contacto-panel {
+    right: 0.5rem;
+    width: 90%;
+  }
+
+  .contacto-btn {
+    bottom: 6rem;
+    right: 0.5rem;
+  }
+}
